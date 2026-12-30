@@ -86,13 +86,14 @@ export default function DashboardGrid({
       { id: "audit-session-timer", x: 8, y: 13, w: 4, h: 2 },
       { id: "event-monitor", x: 0, y: 15, w: 12, h: 4 },
       { id: "contract-call-graph", x: 0, y: 19, w: 12, h: 6 },
+      { id: "proof-history", x: 0, y: 25, w: 12, h: 4 },
     ];
 
     if (role === "admin") {
       base.push({ id: "task-card", x: 4, y: 6, w: 4, h: 3 });
-      base.push({ id: "emergency-halt", x: 0, y: 25, w: 4, h: 2 });
-      base.push({ id: "admin-vault", x: 4, y: 25, w: 4, h: 4 });
-      base.push({ id: "audit-export", x: 8, y: 25, w: 4, h: 4 });
+      base.push({ id: "emergency-halt", x: 0, y: 29, w: 4, h: 2 });
+      base.push({ id: "admin-vault", x: 4, y: 29, w: 4, h: 4 });
+      base.push({ id: "audit-export", x: 8, y: 29, w: 4, h: 4 });
     }
 
     return base;
